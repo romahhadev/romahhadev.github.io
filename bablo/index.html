@@ -207,6 +207,14 @@ h2{font-size:clamp(32px,4.4vw,54px);letter-spacing:-.03em;line-height:1.06;font-
 .tl span{color:var(--muted);font-size:14px}
 @media(max-width:880px){.tl{grid-template-columns:1fr;gap:22px}.tl::before{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto;background:var(--fieldb)}.tl div{padding:0 0 0 34px}}
 
+/* request access: button + final screen (copy of the hero) */
+.req{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--accd);font-weight:700;border-radius:99px;transition:transform .2s,box-shadow .2s}
+.req:hover{transform:translateY(-1px);box-shadow:0 10px 30px -8px rgba(47,224,189,.6)}
+.req svg{transition:transform .2s}.req:hover svg{transform:translateX(3px)}
+nav .req{font-size:14px;padding:8px 16px}
+.hero .req{font-size:18px;padding:16px 28px;margin-top:38px}
+.final{border-top:1px solid rgba(31,46,43,.6)}
+.final::before{left:auto;right:-10%}
 footer{border-top:1px solid var(--cardb);padding:40px 0;color:var(--dim);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
@@ -226,6 +234,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <li><a href="#inside">Всередині</a></li>
     <li><a href="#versions">Версії</a></li>
   </ul>
+  <a class="req" href="https://drive.google.com/drive/folders/1EvtL4_k1hdvClEvVKmwQ2M-kC71pLHgy?usp=sharing" target="_blank" rel="noopener">Request Access</a>
 </div></nav>
 
 <!-- 1. HERO -->
@@ -421,6 +430,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div><b>V5</b><span>Повністю автономний, без Google Sheets</span></div>
     <div class="now"><b>V5.1</b><span>Журнал: один рядок на категорію</span></div>
     <div class="next"><b>Далі</b><span>Архів місяців і експорт у Excel / CSV</span></div>
+  </div>
+</div></section>
+
+<!-- 6. FINAL: copy of the first screen + Request Access -->
+<section class="hero final" id="access"><div class="wrap">
+  <div class="logo reveal"><img src="icon.svg" alt="Іконка Bablo"></div>
+  <div class="reveal d1">
+    <h1><span class="name">Bablo App</span><span class="claim">твоє бабло під контролем.</span></h1>
+    <a class="req" href="https://drive.google.com/drive/folders/1EvtL4_k1hdvClEvVKmwQ2M-kC71pLHgy?usp=sharing" target="_blank" rel="noopener">Click to Request Access <svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+    <div><div class="platform"><i></i>Android · V5.1</div></div>
   </div>
 </div></section>
 
