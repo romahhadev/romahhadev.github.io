@@ -223,29 +223,37 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.logo,.scrollhint::after{animation:none}}
 
-
-/* onboarding V5.5: real screens, blurred, sharp parts in place */
-.obs .obl{position:absolute;inset:0}
-.obs .blur{filter:blur(10px)}
-.obs .sharp{clip-path:inset(100%)}
-.obdim{position:absolute;inset:0;background:rgba(13,22,21,.55)}
-.obo{position:absolute;border:1.5px solid var(--acc);border-radius:24px;z-index:3;pointer-events:none}
-.obbox{position:absolute;left:14px;right:14px;background:var(--card);border:1px solid var(--fieldb);border-radius:18px;padding:16px;z-index:6}
-.obbox h4{font-size:20px;font-weight:700;line-height:1.2!important}.ph .obbox p{font-size:14px;color:rgba(255,255,255,.75);margin-top:6px;line-height:1.45!important;text-align:left;max-width:none}
-.obdots{position:absolute;left:0;right:0;bottom:84px;display:flex;justify-content:center;gap:6px;z-index:6}
-.obdots i{width:6px;height:6px;border-radius:3px;background:var(--fieldb)}.obdots i.o{width:18px;background:var(--acc)}
-.obhint{position:absolute;left:0;right:0;bottom:102px;text-align:center;font-size:13px;color:rgba(255,255,255,.75);z-index:6}
-.obskip{position:absolute;right:22px;top:34px;font-size:14px;color:var(--muted);z-index:6}
-.obsheet{position:absolute;left:0;right:0;top:205px;bottom:0;background:var(--bg);border-radius:26px 26px 0 0;padding:10px 18px 0;z-index:4;box-shadow:0 -1px 0 var(--cardb)}
-.obsheet .two small{font-size:12px;color:var(--muted);display:block}.obsheet .two b{font-size:24px;font-weight:700;display:block;padding-top:6px}.obsheet .two span{font-size:11px;color:var(--dim);display:block}
-.obsheet .sec{font-size:12px;color:var(--muted);font-weight:700;padding:20px 4px 10px}
-.cbr{display:flex;align-items:center;padding-top:6px;font-size:14px}.cbr img{width:22px;height:22px;margin-right:10px}.cbr span{flex:1}.cbr em{font-style:normal;font-size:12px;color:var(--dim);margin-left:6px}
-.pr{display:flex;align-items:center;gap:7px;padding-top:9px}.pn{flex:1;font-size:14px;color:rgba(255,255,255,.8);border-bottom:1px dashed var(--fieldb);padding-bottom:2px}
-.nb{background:var(--field);border:1px solid var(--fieldb);border-radius:10px;padding:7px 4px;text-align:center;font-size:15px;font-weight:700;height:36px}.nb.u{width:64px}.nb.r{width:62px}
-.pres{text-align:right;font-size:14px;color:var(--dim);padding:4px 20px 0 0}.addl{font-size:13px;color:var(--acc);padding:10px 0 4px}
+/* ---------- onboarding screens (V5.4) ---------- */
+.ob{position:absolute;left:0;right:0;top:24px;bottom:0;display:flex;flex-direction:column;background:var(--bg)}
+.obt{display:flex;align-items:center;padding:10px 14px;font-size:14px;color:var(--muted)}
+.obt .m{flex:1}.obt .r{flex:1;text-align:right}.obt .n{font-size:13px;color:var(--dim)}
+.obp{margin:0 14px;height:6px;border-radius:3px;background:var(--track);overflow:hidden}
+.obp i{display:block;height:100%;background:var(--acc);border-radius:3px}
+.obb{flex:1;padding:16px 12px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.obh{padding:0 6px}
+.obh h4{font-size:26px;font-weight:700;line-height:1.15!important}
+.ob .obh p{font-size:15px;color:var(--muted);margin-top:8px;text-align:left;max-width:none}
+.obbtn{margin:12px;border-radius:18px;background:var(--acc);color:var(--accd);text-align:center;padding:16px;font-size:17px;font-weight:700}
+.obn{font-size:13px;color:var(--dim);padding:0 6px}
+.tip{padding:6px 0}.tip b{display:block;color:var(--acc);font-size:14px}.tip span{font-size:14px;color:rgba(255,255,255,.8)}
+.pr{display:flex;align-items:center;gap:7px;padding-top:9px}
+.pn{flex:1;font-size:14px;color:rgba(255,255,255,.8);border-bottom:1px dashed var(--fieldb);padding-bottom:2px}
+.nb{background:var(--field);border:1px solid var(--fieldb);border-radius:10px;padding:7px 4px;text-align:center;font-size:15px;font-weight:700;height:36px}
+.nb.u{width:64px}.nb.r{width:62px}
+.pres{text-align:right;font-size:14px;color:var(--dim);padding:4px 20px 0 0}
+.nbu{font-size:12px;color:var(--dim);padding:8px 0 2px}
+.addl{font-size:13px;color:var(--acc);padding:10px 0 4px}
 .tot{display:flex;padding:6px 20px 0 0}.tot span{flex:1;font-size:14px;color:rgba(255,255,255,.8)}.tot b{font-size:15px}
+.big{font-size:26px;font-weight:700;color:var(--acc);padding-top:8px}
+.sx{display:flex;justify-content:space-evenly;padding:8px 0}
+.ringrow{display:flex;align-items:center;gap:14px;padding-bottom:6px}
+.ringrow small{font-size:12px;color:var(--muted);display:block}.ringrow b{font-size:18px}
+.cb{display:flex;padding-top:8px;font-size:14px}.cb span{flex:1;color:rgba(255,255,255,.8)}.cb b{font-weight:700}
 .devnote{margin:44px auto 0;max-width:720px;background:var(--card);border:1px solid var(--cardb);border-radius:22px;padding:26px}
 .devnote h4{font-size:18px;margin-bottom:8px}.devnote p{color:var(--muted);font-size:15px}
+.devnote .tg{display:inline-flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;color:var(--text)}
+.devnote .sw{width:44px;height:24px;border-radius:12px;background:var(--acc);position:relative}.devnote .sw::after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--accd)}
+
 </style>
 </head>
 <body>
@@ -268,7 +276,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="reveal d1">
     <h1><span class="name">Bablo –</span><span class="claim">твоє бабло під контролем.</span></h1>
     <p><b>Особистий фінансовий трекер.</b> Записуєш витрату за дві секунди, у будь-якій із чотирьох валют, і одразу бачиш, скільки ще можна витратити сьогодні.</p>
-    <div class="platform"><i></i>Android · V5.5</div>
+    <div class="platform"><i></i>Android · V5.9</div>
   </div>
 </div>
 <div class="scrollhint">Гортай</div>
@@ -410,543 +418,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </div></section>
 
 <!-- 3. CALC -->
-<!-- 2b. ONBOARDING (V5.5) -->
+<!-- 2b. ONBOARDING (V5.4) -->
 <section id="onboarding" style="padding-top:40px"><div class="wrap">
   <div class="center reveal">
-    <div class="eyebrow">Онбординг · V5.5</div>
-    <h2>Перший запуск – прямо на справжніх екранах.</h2>
-    <p class="sub">Онбординг іде поверх самого додатка: кожен крок відкриває свою вкладку, все зайве сильно розмите, а те, про що мова, лишається чітким на своєму місці. Гортаєш свайпом, прогрес – крапками над панеллю вкладок.</p>
+    <div class="eyebrow">Онбординг · V5.4</div>
+    <h2>Перший запуск за одинадцять екранів.</h2>
+    <p class="sub">Коротке знайомство в стилі «без зайвих слів»: введи дохід, відклади, додай обов'язкові платежі – і одразу побачиш свій денний ліміт. Решта екранів показує, що де в додатку.</p>
   </div>
-  <div class="phones"><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t=""><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        </div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        </div><div class="obskip">Skip</div><div class="obbox" style="top:250px"><h4>Hey! Let's sort out your money</h4><p>Bablo tells you how much you can spend today – and keeps you honest. Four quick steps: income, savings, payments, your daily limit.</p></div><div class="obhint">Swipe right to continue &nbsp;→</div><div class="obdots"><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tabs"><div class="on"><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>1. Привіт</h3><p>Розмитий Home, підказка свайпу.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="inc"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page st">
-          <div class="ttl"><b>Settings</b></div>
-          <div class="card">
-            <div class="t11a">SUMMARY</div>
-            <div class="vrow"><span>Remain USD</span><b class="accent">1 540.00</b></div>
-            <div class="vrow"><span>Remain (-save) USD</span><b class="accent">1 240.00</b></div>
-            <div class="vrow"><span>Remain (-save) RON</span><b>5 580.00</b></div>
-            <div class="vrow"><span>Cycle days</span><b>31</b></div>
-            <div class="vrow"><span>To spend / day USD</span><b class="accent">40.00</b></div>
-            <div class="vrow"><span>To spend / day RON</span><b class="accent">180.00</b></div>
-          </div>
-          <div class="card" data-ob="inc">
-            <div class="t11a">INCOME</div>
-            <div class="frow"><div class="l"><span>Salary USD</span></div><div class="f">2000</div></div>
-            <div class="frow"><div class="l"><span>To save USD</span></div><div class="f">300</div></div>
-            <div class="frow"><div class="l"><span>Cycle start day</span></div><div class="f">8</div></div>
-            <div class="frow"><div class="l"><span>Cycle end day</span><small>next month · empty = day before start</small></div><div class="f"></div></div>
-          </div>
-        </div>
-        </div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page st">
-          <div class="ttl"><b>Settings</b></div>
-          <div class="card">
-            <div class="t11a">SUMMARY</div>
-            <div class="vrow"><span>Remain USD</span><b class="accent">1 540.00</b></div>
-            <div class="vrow"><span>Remain (-save) USD</span><b class="accent">1 240.00</b></div>
-            <div class="vrow"><span>Remain (-save) RON</span><b>5 580.00</b></div>
-            <div class="vrow"><span>Cycle days</span><b>31</b></div>
-            <div class="vrow"><span>To spend / day USD</span><b class="accent">40.00</b></div>
-            <div class="vrow"><span>To spend / day RON</span><b class="accent">180.00</b></div>
-          </div>
-          <div class="card" data-ob="inc">
-            <div class="t11a">INCOME</div>
-            <div class="frow"><div class="l"><span>Salary USD</span></div><div class="f">2000</div></div>
-            <div class="frow"><div class="l"><span>To save USD</span></div><div class="f">300</div></div>
-            <div class="frow"><div class="l"><span>Cycle start day</span></div><div class="f">8</div></div>
-            <div class="frow"><div class="l"><span>Cycle end day</span><small>next month · empty = day before start</small></div><div class="f"></div></div>
-          </div>
-        </div>
-        </div><div class="obskip">Skip</div><div class="obbox" style="top:66px"><h4>How much do you get per month?</h4><p>Settings → Income. Salary, freelance – whatever you can count on. In US dollars.</p></div><div class="obdots"><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tabs"><div><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div class="on"><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>2. Дохід</h3><p>Settings → Income, поле можна заповнити одразу.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="inc"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page st">
-          <div class="ttl"><b>Settings</b></div>
-          <div class="card">
-            <div class="t11a">SUMMARY</div>
-            <div class="vrow"><span>Remain USD</span><b class="accent">1 540.00</b></div>
-            <div class="vrow"><span>Remain (-save) USD</span><b class="accent">1 240.00</b></div>
-            <div class="vrow"><span>Remain (-save) RON</span><b>5 580.00</b></div>
-            <div class="vrow"><span>Cycle days</span><b>31</b></div>
-            <div class="vrow"><span>To spend / day USD</span><b class="accent">40.00</b></div>
-            <div class="vrow"><span>To spend / day RON</span><b class="accent">180.00</b></div>
-          </div>
-          <div class="card" data-ob="inc">
-            <div class="t11a">INCOME</div>
-            <div class="frow"><div class="l"><span>Salary USD</span></div><div class="f">2000</div></div>
-            <div class="frow"><div class="l"><span>To save USD</span></div><div class="f">300</div></div>
-            <div class="frow"><div class="l"><span>Cycle start day</span></div><div class="f">8</div></div>
-            <div class="frow"><div class="l"><span>Cycle end day</span><small>next month · empty = day before start</small></div><div class="f"></div></div>
-          </div>
-        </div>
-        </div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page st">
-          <div class="ttl"><b>Settings</b></div>
-          <div class="card">
-            <div class="t11a">SUMMARY</div>
-            <div class="vrow"><span>Remain USD</span><b class="accent">1 540.00</b></div>
-            <div class="vrow"><span>Remain (-save) USD</span><b class="accent">1 240.00</b></div>
-            <div class="vrow"><span>Remain (-save) RON</span><b>5 580.00</b></div>
-            <div class="vrow"><span>Cycle days</span><b>31</b></div>
-            <div class="vrow"><span>To spend / day USD</span><b class="accent">40.00</b></div>
-            <div class="vrow"><span>To spend / day RON</span><b class="accent">180.00</b></div>
-          </div>
-          <div class="card" data-ob="inc">
-            <div class="t11a">INCOME</div>
-            <div class="frow"><div class="l"><span>Salary USD</span></div><div class="f">2000</div></div>
-            <div class="frow"><div class="l"><span>To save USD</span></div><div class="f">300</div></div>
-            <div class="frow"><div class="l"><span>Cycle start day</span></div><div class="f">8</div></div>
-            <div class="frow"><div class="l"><span>Cycle end day</span><small>next month · empty = day before start</small></div><div class="f"></div></div>
-          </div>
-        </div>
-        </div><div class="obskip">Skip</div><div class="obbox" style="top:66px"><h4>How much do you want to save?</h4><p>We take it off first, so you can't spend it by accident. Then the day your month starts – usually payday.</p></div><div class="obdots"><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tabs"><div><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div class="on"><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>3. Заощадження</h3><p>Та сама картка: скільки відкласти й день старту місяця.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="pay"><div class="obl blur"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="page st"><div class="card"><div class="frow"><div class="l"><span>Cycle start day</span></div><div class="f">8</div></div><div class="frow"><div class="l"><span>Cycle end day</span><small>next month · empty = day before start</small></div><div class="f"></div></div></div><div class="card" data-ob="pay"><div class="t11a">NEED TO PAY · 2/10</div><div class="pr"><div class="pn">Rent</div><div class="nb u">12000</div><div class="nb r">46.30</div><svg width="16" height="18" viewBox="0 0 18 20" fill="none" stroke="#2FE0BD" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.2c-.8-1.3-2.4-2-4.4-2-2.6 0-4.3 1.3-4.3 3.1 0 4.3 8.6 2.4 8.6 6.9 0 1.9-1.8 3.4-4.5 3.4-2.2 0-3.9-.9-4.6-2.4" stroke-width="1.8"/><path d="M7.4 1v18M10.6 1v18" stroke-width="1.5"/></svg><span style="width:10px;font-size:10px;color:var(--dim)">✕</span></div><div class="pres">= $259</div><div class="pr"><div class="pn">Loan</div><div class="nb u">6000</div><div class="nb r"></div><svg width="16" height="18" viewBox="0 0 18 20" fill="none" stroke="#2FE0BD" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.2c-.8-1.3-2.4-2-4.4-2-2.6 0-4.3 1.3-4.3 3.1 0 4.3 8.6 2.4 8.6 6.9 0 1.9-1.8 3.4-4.5 3.4-2.2 0-3.9-.9-4.6-2.4" stroke-width="1.8"/><path d="M7.4 1v18M10.6 1v18" stroke-width="1.5"/></svg><span style="width:10px;font-size:10px;color:var(--dim)">✕</span></div><div class="pres">= $145</div><div class="addl">＋ add line</div><div class="tot"><span>Total UAH</span><b>18000</b></div><div class="tot"><span>Total in USD</span><b class="accent">$404</b></div></div><div style="margin:0 6px;border-radius:18px;background:var(--acc);color:var(--accd);text-align:center;padding:16px;font-size:17px;font-weight:700">Save</div></div></div><div class="obdim"></div><div class="obl sharp"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="page st"><div class="card"><div class="frow"><div class="l"><span>Cycle start day</span></div><div class="f">8</div></div><div class="frow"><div class="l"><span>Cycle end day</span><small>next month · empty = day before start</small></div><div class="f"></div></div></div><div class="card" data-ob="pay"><div class="t11a">NEED TO PAY · 2/10</div><div class="pr"><div class="pn">Rent</div><div class="nb u">12000</div><div class="nb r">46.30</div><svg width="16" height="18" viewBox="0 0 18 20" fill="none" stroke="#2FE0BD" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.2c-.8-1.3-2.4-2-4.4-2-2.6 0-4.3 1.3-4.3 3.1 0 4.3 8.6 2.4 8.6 6.9 0 1.9-1.8 3.4-4.5 3.4-2.2 0-3.9-.9-4.6-2.4" stroke-width="1.8"/><path d="M7.4 1v18M10.6 1v18" stroke-width="1.5"/></svg><span style="width:10px;font-size:10px;color:var(--dim)">✕</span></div><div class="pres">= $259</div><div class="pr"><div class="pn">Loan</div><div class="nb u">6000</div><div class="nb r"></div><svg width="16" height="18" viewBox="0 0 18 20" fill="none" stroke="#2FE0BD" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.2c-.8-1.3-2.4-2-4.4-2-2.6 0-4.3 1.3-4.3 3.1 0 4.3 8.6 2.4 8.6 6.9 0 1.9-1.8 3.4-4.5 3.4-2.2 0-3.9-.9-4.6-2.4" stroke-width="1.8"/><path d="M7.4 1v18M10.6 1v18" stroke-width="1.5"/></svg><span style="width:10px;font-size:10px;color:var(--dim)">✕</span></div><div class="pres">= $145</div><div class="addl">＋ add line</div><div class="tot"><span>Total UAH</span><b>18000</b></div><div class="tot"><span>Total in USD</span><b class="accent">$404</b></div></div><div style="margin:0 6px;border-radius:18px;background:var(--acc);color:var(--accd);text-align:center;padding:16px;font-size:17px;font-weight:700">Save</div></div></div><div class="obskip">Skip</div><div class="obbox" style="top:66px"><h4>What must you pay?</h4><p>Rent, loans, subscriptions. Amount in UAH · the rate you really pay at (empty = NBU) · tap the sign to pick $ € lei.</p></div><div class="obdots"><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tabs"><div><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div class="on"><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>4. Що треба сплатити</h3><p>Need to pay: гривні, свій курс, знак валюти.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="mid,strip"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        </div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        </div><div class="obskip">Skip</div><div class="obbox" style="top:66px"><h4>Here's your daily limit</h4><p>Type what you spent, pick the currency and tap →. The strip at the bottom shows today against your limit.</p></div><div class="obdots"><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tabs"><div class="on"><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>5. Денний ліміт</h3><p>Поле суми, валюта і смужка «сьогодні» на Home.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="grid"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        </div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        </div><div class="obskip">Skip</div><div class="obbox" style="bottom:128px"><h4>Make categories yours</h4><p>Tap a tile before adding. Hold and drag to reorder, drag off the grid to hide, ＋ to add your own or bring one back.</p></div><div class="obdots"><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i></div><div class="tabs"><div class="on"><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>6. Категорії</h3><p>Сітка категорій: переставити, сховати, додати.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="s_today,s_remain,s_buffer"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        <div class="obsheet"><div class="handle" style="margin:0 auto 16px"></div><div class="card" data-ob="s_today" style="display:flex;align-items:center;gap:16px"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="33" fill="none" stroke="#1C2A28" stroke-width="8"/><circle cx="37" cy="37" r="33" fill="none" stroke="#2FE0BD" stroke-width="8" stroke-linecap="round" stroke-dasharray="138.9 207.3" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" fill="#2FE0BD" font-size="14" font-weight="700" font-family="DM Sans">67%</text></svg><div><div class="muted" style="font-size:12px">Spent today</div><div class="tv"><b>120</b><span>  / 180 RON</span></div><div style="font-size:12px"><span class="accent">60 RON left today</span></div></div></div><div class="two" style="margin-top:12px"><div class="card" data-ob="s_remain"><small>Remain total</small><b>4 940</b><span class="sm2">RON · tap to switch</span></div><div class="card" data-ob="s_buffer"><small>Buffer</small><b class="accent">+80</b><span>RON · 183/day till end</span></div></div><div class="sec">TODAY BY CATEGORY</div><div class="card" data-ob="s_cats"><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>75 RON</b><em>42%</em></div><div class="bar" style="margin-left:32px"><i style="width:42%"></i></div><div class="cbr"><img src="emoji_fuel.png" alt=""><span>Fuel</span><b>45 RON</b><em>25%</em></div><div class="bar" style="margin-left:32px"><i style="width:25%"></i></div></div><div class="sec">CYCLE BY CATEGORY</div><div class="card"><div class="muted" style="font-size:12px">640 of 5 580 RON</div><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>310 RON</b><em>6%</em></div><div class="bar" style="margin-left:32px"><i style="width:6%"></i></div></div></div></div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        <div class="obsheet"><div class="handle" style="margin:0 auto 16px"></div><div class="card" data-ob="s_today" style="display:flex;align-items:center;gap:16px"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="33" fill="none" stroke="#1C2A28" stroke-width="8"/><circle cx="37" cy="37" r="33" fill="none" stroke="#2FE0BD" stroke-width="8" stroke-linecap="round" stroke-dasharray="138.9 207.3" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" fill="#2FE0BD" font-size="14" font-weight="700" font-family="DM Sans">67%</text></svg><div><div class="muted" style="font-size:12px">Spent today</div><div class="tv"><b>120</b><span>  / 180 RON</span></div><div style="font-size:12px"><span class="accent">60 RON left today</span></div></div></div><div class="two" style="margin-top:12px"><div class="card" data-ob="s_remain"><small>Remain total</small><b>4 940</b><span class="sm2">RON · tap to switch</span></div><div class="card" data-ob="s_buffer"><small>Buffer</small><b class="accent">+80</b><span>RON · 183/day till end</span></div></div><div class="sec">TODAY BY CATEGORY</div><div class="card" data-ob="s_cats"><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>75 RON</b><em>42%</em></div><div class="bar" style="margin-left:32px"><i style="width:42%"></i></div><div class="cbr"><img src="emoji_fuel.png" alt=""><span>Fuel</span><b>45 RON</b><em>25%</em></div><div class="bar" style="margin-left:32px"><i style="width:25%"></i></div></div><div class="sec">CYCLE BY CATEGORY</div><div class="card"><div class="muted" style="font-size:12px">640 of 5 580 RON</div><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>310 RON</b><em>6%</em></div><div class="bar" style="margin-left:32px"><i style="width:6%"></i></div></div></div></div><div class="obskip">Skip</div><div class="obbox" style="top:66px"><h4>Swipe up: stats</h4><p>Pull the strip up. Spent today vs your limit · Remain total – left this month · Buffer – ahead of the plan (+) or behind it (−).</p></div><div class="obdots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i></div><div class="tabs"><div class="on"><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>7. Шторка статистики</h3><p>Сьогодні, залишок і буфер у справжній шторці.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="s_cats"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        <div class="obsheet"><div class="handle" style="margin:0 auto 16px"></div><div class="card" data-ob="s_today" style="display:flex;align-items:center;gap:16px"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="33" fill="none" stroke="#1C2A28" stroke-width="8"/><circle cx="37" cy="37" r="33" fill="none" stroke="#2FE0BD" stroke-width="8" stroke-linecap="round" stroke-dasharray="138.9 207.3" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" fill="#2FE0BD" font-size="14" font-weight="700" font-family="DM Sans">67%</text></svg><div><div class="muted" style="font-size:12px">Spent today</div><div class="tv"><b>120</b><span>  / 180 RON</span></div><div style="font-size:12px"><span class="accent">60 RON left today</span></div></div></div><div class="two" style="margin-top:12px"><div class="card" data-ob="s_remain"><small>Remain total</small><b>4 940</b><span class="sm2">RON · tap to switch</span></div><div class="card" data-ob="s_buffer"><small>Buffer</small><b class="accent">+80</b><span>RON · 183/day till end</span></div></div><div class="sec">TODAY BY CATEGORY</div><div class="card" data-ob="s_cats"><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>75 RON</b><em>42%</em></div><div class="bar" style="margin-left:32px"><i style="width:42%"></i></div><div class="cbr"><img src="emoji_fuel.png" alt=""><span>Fuel</span><b>45 RON</b><em>25%</em></div><div class="bar" style="margin-left:32px"><i style="width:25%"></i></div></div><div class="sec">CYCLE BY CATEGORY</div><div class="card"><div class="muted" style="font-size:12px">640 of 5 580 RON</div><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>310 RON</b><em>6%</em></div><div class="bar" style="margin-left:32px"><i style="width:6%"></i></div></div></div></div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        <div class="obsheet"><div class="handle" style="margin:0 auto 16px"></div><div class="card" data-ob="s_today" style="display:flex;align-items:center;gap:16px"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="33" fill="none" stroke="#1C2A28" stroke-width="8"/><circle cx="37" cy="37" r="33" fill="none" stroke="#2FE0BD" stroke-width="8" stroke-linecap="round" stroke-dasharray="138.9 207.3" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" fill="#2FE0BD" font-size="14" font-weight="700" font-family="DM Sans">67%</text></svg><div><div class="muted" style="font-size:12px">Spent today</div><div class="tv"><b>120</b><span>  / 180 RON</span></div><div style="font-size:12px"><span class="accent">60 RON left today</span></div></div></div><div class="two" style="margin-top:12px"><div class="card" data-ob="s_remain"><small>Remain total</small><b>4 940</b><span class="sm2">RON · tap to switch</span></div><div class="card" data-ob="s_buffer"><small>Buffer</small><b class="accent">+80</b><span>RON · 183/day till end</span></div></div><div class="sec">TODAY BY CATEGORY</div><div class="card" data-ob="s_cats"><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>75 RON</b><em>42%</em></div><div class="bar" style="margin-left:32px"><i style="width:42%"></i></div><div class="cbr"><img src="emoji_fuel.png" alt=""><span>Fuel</span><b>45 RON</b><em>25%</em></div><div class="bar" style="margin-left:32px"><i style="width:25%"></i></div></div><div class="sec">CYCLE BY CATEGORY</div><div class="card"><div class="muted" style="font-size:12px">640 of 5 580 RON</div><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>310 RON</b><em>6%</em></div><div class="bar" style="margin-left:32px"><i style="width:6%"></i></div></div></div></div><div class="obskip">Skip</div><div class="obbox" style="top:66px"><h4>Where the money goes</h4><p>Today by category – what ate the limit. Below it, the same for the whole cycle.</p></div><div class="obdots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i></div><div class="tabs"><div class="on"><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>8. Куди йдуть гроші</h3><p>Витрати за категоріями в шторці.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="s_buffer,s_today"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        <div class="obsheet"><div class="handle" style="margin:0 auto 16px"></div><div class="card" data-ob="s_today" style="display:flex;align-items:center;gap:16px"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="33" fill="none" stroke="#1C2A28" stroke-width="8"/><circle cx="37" cy="37" r="33" fill="none" stroke="#FF6B6B" stroke-width="8" stroke-linecap="round" stroke-dasharray="207.3 207.3" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" fill="#FF6B6B" font-size="14" font-weight="700" font-family="DM Sans">128%</text></svg><div><div class="muted" style="font-size:12px">Spent today</div><div class="tv"><b style="color:var(--bad)">230</b><span>  / 180 RON</span></div><div style="font-size:12px"><span style="color:var(--bad)">50 RON over today</span></div></div></div><div class="two" style="margin-top:12px"><div class="card" data-ob="s_remain"><small>Remain total</small><b>4 830</b><span class="sm2">RON · tap to switch</span></div><div class="card" data-ob="s_buffer"><small>Buffer</small><b style="color:var(--bad)">−160</b><span>RON · 172/day till end</span></div></div><div class="sec">TODAY BY CATEGORY</div><div class="card" data-ob="s_cats"><div class="cbr"><img src="emoji_eatout.png" alt=""><span>Eating out</span><b>140 RON</b><em>78%</em></div><div class="bar" style="margin-left:32px"><i style="width:78%"></i></div><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>90 RON</b><em>50%</em></div><div class="bar" style="margin-left:32px"><i style="width:50%"></i></div></div><div class="sec">CYCLE BY CATEGORY</div><div class="card"><div class="muted" style="font-size:12px">640 of 5 580 RON</div><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>310 RON</b><em>6%</em></div><div class="bar" style="margin-left:32px"><i style="width:6%"></i></div></div></div></div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page home">
-          <div class="hd"><div class="cyc">Cycle 08.12 – 07.01</div><div class="day">Day 4 of 31</div></div>
-          <div class="cgrid" data-ob="grid">
-            <div class="tile sel"><img src="emoji_food.png" alt=""></div>
-            <div class="tile"><img src="emoji_beer.png" alt=""></div>
-            <div class="tile"><img src="emoji_spirits.png" alt=""></div>
-            <div class="tile"><img src="emoji_eatout.png" alt=""></div>
-            <div class="tile"><img src="emoji_fuel.png" alt=""></div>
-            <div class="tile"><img src="emoji_subs.png" alt=""></div>
-            <div class="tile"><img src="emoji_gifts.png" alt=""></div>
-            <div class="tile"><img src="emoji_electronics.png" alt=""></div>
-            <div class="tile add">+</div>
-          </div>
-          <div class="mid" data-ob="mid">
-            <div class="amt">
-              <div class="v">45</div>
-              <div class="go"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="#052620" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></div>
-            </div>
-            <div class="added"><b>✓ 45 RON · </b><img src="emoji_food.png" alt=""><span class="muted">&nbsp;Food</span><span class="edit">Edit</span></div>
-            <div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div>
-          </div>
-          <div class="card strip" data-ob="strip">
-            <div class="handle"></div>
-            <div style="font-size:12px" class="muted">Today</div>
-            <div class="tv"><b>120</b><span>  / 180 RON</span></div>
-            <div class="bar"><i style="width:66.7%"></i></div>
-          </div>
-        </div>
-        <div class="obsheet"><div class="handle" style="margin:0 auto 16px"></div><div class="card" data-ob="s_today" style="display:flex;align-items:center;gap:16px"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="33" fill="none" stroke="#1C2A28" stroke-width="8"/><circle cx="37" cy="37" r="33" fill="none" stroke="#FF6B6B" stroke-width="8" stroke-linecap="round" stroke-dasharray="207.3 207.3" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" fill="#FF6B6B" font-size="14" font-weight="700" font-family="DM Sans">128%</text></svg><div><div class="muted" style="font-size:12px">Spent today</div><div class="tv"><b style="color:var(--bad)">230</b><span>  / 180 RON</span></div><div style="font-size:12px"><span style="color:var(--bad)">50 RON over today</span></div></div></div><div class="two" style="margin-top:12px"><div class="card" data-ob="s_remain"><small>Remain total</small><b>4 830</b><span class="sm2">RON · tap to switch</span></div><div class="card" data-ob="s_buffer"><small>Buffer</small><b style="color:var(--bad)">−160</b><span>RON · 172/day till end</span></div></div><div class="sec">TODAY BY CATEGORY</div><div class="card" data-ob="s_cats"><div class="cbr"><img src="emoji_eatout.png" alt=""><span>Eating out</span><b>140 RON</b><em>78%</em></div><div class="bar" style="margin-left:32px"><i style="width:78%"></i></div><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>90 RON</b><em>50%</em></div><div class="bar" style="margin-left:32px"><i style="width:50%"></i></div></div><div class="sec">CYCLE BY CATEGORY</div><div class="card"><div class="muted" style="font-size:12px">640 of 5 580 RON</div><div class="cbr"><img src="emoji_food.png" alt=""><span>Food</span><b>310 RON</b><em>6%</em></div><div class="bar" style="margin-left:32px"><i style="width:6%"></i></div></div></div></div><div class="obskip">Skip</div><div class="obbox" style="top:66px"><h4>Overspent? The limit adjusts</h4><p>When Buffer goes red, the daily limit is recounted the next morning: what's left ÷ days left. During the day it stays fixed.</p></div><div class="obdots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i></div><div class="tabs"><div class="on"><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>9. Перевитрата</h3><p>Червоний буфер і новий ліміт на день.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="days"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page jr">
-          <div class="hd"><b>Journal</b><span>  08.12 – 07.01</span></div>
-          <div class="two">
-            <div class="card"><small>Spent cycle</small><b>640 RON</b></div>
-            <div class="card"><small>Left cycle</small><b>4 940 RON</b></div>
-          </div>
-          <div class="days" data-ob="days">
-            <div class="card dc today">
-              <div class="h"><span>Fri 11.12  · today</span><em>120 RON</em></div>
-              <div class="jrow"><img class="c" src="emoji_food.png" alt=""><span>85.00 RON</span><div class="m"><img src="emoji_mark_edit.png" alt=""></div></div>
-              <div class="jrow"><img class="c" src="emoji_beer.png" alt=""><span>23.00 RON</span><div class="m"><img src="emoji_mark_edit.png" alt=""></div></div>
-              <div class="jrow"><img class="c" src="emoji_subs.png" alt=""><span>12.00 RON</span><div class="m"><img src="emoji_mark_edit.png" alt=""></div></div>
-            </div>
-            <div class="card dc fut"><div class="h"><span>Sat 12.12</span><em>0 RON</em></div></div>
-            <div class="card dc fut"><div class="h"><span>Sun 13.12</span><em>0 RON</em></div></div>
-            <div class="card dc fut"><div class="h"><span>Mon 14.12</span><em>0 RON</em></div></div>
-            <div class="card dc fut"><div class="h"><span>Tue 15.12</span><em>0 RON</em></div></div>
-          </div>
-        </div>
-        </div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page jr">
-          <div class="hd"><b>Journal</b><span>  08.12 – 07.01</span></div>
-          <div class="two">
-            <div class="card"><small>Spent cycle</small><b>640 RON</b></div>
-            <div class="card"><small>Left cycle</small><b>4 940 RON</b></div>
-          </div>
-          <div class="days" data-ob="days">
-            <div class="card dc today">
-              <div class="h"><span>Fri 11.12  · today</span><em>120 RON</em></div>
-              <div class="jrow"><img class="c" src="emoji_food.png" alt=""><span>85.00 RON</span><div class="m"><img src="emoji_mark_edit.png" alt=""></div></div>
-              <div class="jrow"><img class="c" src="emoji_beer.png" alt=""><span>23.00 RON</span><div class="m"><img src="emoji_mark_edit.png" alt=""></div></div>
-              <div class="jrow"><img class="c" src="emoji_subs.png" alt=""><span>12.00 RON</span><div class="m"><img src="emoji_mark_edit.png" alt=""></div></div>
-            </div>
-            <div class="card dc fut"><div class="h"><span>Sat 12.12</span><em>0 RON</em></div></div>
-            <div class="card dc fut"><div class="h"><span>Sun 13.12</span><em>0 RON</em></div></div>
-            <div class="card dc fut"><div class="h"><span>Mon 14.12</span><em>0 RON</em></div></div>
-            <div class="card dc fut"><div class="h"><span>Tue 15.12</span><em>0 RON</em></div></div>
-          </div>
-        </div>
-        </div><div class="obskip">Skip</div><div class="obbox" style="top:66px"><h4>Journal: every day of the cycle</h4><p>A card per day with the total. Tap a card to open it, ✏️ to edit or delete.</p></div><div class="obdots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i></div><div class="tabs"><div><img src="emoji_tab_home.png" alt=""><i></i></div><div class="on"><img src="emoji_tab_journal.png" alt=""><i></i></div><div><img src="emoji_tab_converter.png" alt=""><i></i></div><div><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>10. Журнал</h3><p>Картки днів циклу.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr obs" data-t="mode,res"><div class="obl blur">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page cv">
-          <div class="ttl"><b>Converter</b><span>↻ update</span></div>
-          <div class="seg" data-ob="mode"><div class="on">RO</div><div>UA</div><div>MAN</div></div>
-          <div class="card">
-            <div class="fld">100</div>
-            <div style="height:12px"></div>
-            <div class="crow"><span>From</span><div class="ch"><div class="on">EUR</div><div>USD</div><div>UAH</div><div>RON</div></div></div>
-            <div class="swap"><div><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#2FE0BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 15V3M2.5 6l3-3 3 3M12.5 3v12M9.5 12l3 3 3-3"/></svg></div></div>
-            <div class="crow"><span>To</span><div class="ch"><div>EUR</div><div>USD</div><div>UAH</div><div class="on">RON</div></div></div>
-          </div>
-          <div class="card" data-ob="res">
-            <div class="t11a">BNR · 2026-12-11</div>
-            <div class="res">497.70 RON</div>
-            <div class="rate">1 EUR = 4.9770 RON</div>
-            <div class="hint">tap a number to copy</div>
-          </div>
-        </div>
-        </div><div class="obdim"></div><div class="obl sharp">
-        <div class="sbar"><span>9:41</span><span class="bat"></span></div>
-        <div class="page cv">
-          <div class="ttl"><b>Converter</b><span>↻ update</span></div>
-          <div class="seg" data-ob="mode"><div class="on">RO</div><div>UA</div><div>MAN</div></div>
-          <div class="card">
-            <div class="fld">100</div>
-            <div style="height:12px"></div>
-            <div class="crow"><span>From</span><div class="ch"><div class="on">EUR</div><div>USD</div><div>UAH</div><div>RON</div></div></div>
-            <div class="swap"><div><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#2FE0BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 15V3M2.5 6l3-3 3 3M12.5 3v12M9.5 12l3 3 3-3"/></svg></div></div>
-            <div class="crow"><span>To</span><div class="ch"><div>EUR</div><div>USD</div><div>UAH</div><div class="on">RON</div></div></div>
-          </div>
-          <div class="card" data-ob="res">
-            <div class="t11a">BNR · 2026-12-11</div>
-            <div class="res">497.70 RON</div>
-            <div class="rate">1 EUR = 4.9770 RON</div>
-            <div class="hint">tap a number to copy</div>
-          </div>
-        </div>
-        </div><div class="obskip">Skip</div><div class="obbox" style="bottom:128px"><h4>One more thing: converter</h4><p>RO – BNR, UA – NBU, Monobank, A-Bank, MAN – your own rate. Tap a number to copy it.</p></div><div class="obhint">Swipe to finish &nbsp;→</div><div class="obdots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i></div><div class="tabs"><div><img src="emoji_tab_home.png" alt=""><i></i></div><div><img src="emoji_tab_journal.png" alt=""><i></i></div><div class="on"><img src="emoji_tab_converter.png" alt=""><i></i></div><div><img src="emoji_tab_settings.png" alt=""><i></i></div></div></div></div></div><h3>11. Конвертер</h3><p>Режими курсів і результат.</p></div></div>
+  <div class="phones obgrid"><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m"></span><span class="n">1 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:9.1%"></i></div><div class="obb"><div class="obh"><h4>Hey! Let's sort out your money 👋</h4><p>Bablo tells you how much you can spend today – and keeps you honest.</p></div><div class="card"><div class="t11a">4 quick steps</div><div style="padding:5px 0;font-size:15px;color:rgba(255,255,255,.85)">1&nbsp;&nbsp;&nbsp;Your monthly income</div><div style="padding:5px 0;font-size:15px;color:rgba(255,255,255,.85)">2&nbsp;&nbsp;&nbsp;How much you want to save</div><div style="padding:5px 0;font-size:15px;color:rgba(255,255,255,.85)">3&nbsp;&nbsp;&nbsp;What you must pay</div><div style="padding:5px 0;font-size:15px;color:rgba(255,255,255,.85)">4&nbsp;&nbsp;&nbsp;Your daily limit</div></div></div><div class="obbtn">Let's go</div></div></div></div></div><h3>1. Привіт</h3><p>Вітальний екран: що буде далі.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">2 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:18.2%"></i></div><div class="obb"><div class="obh"><h4>How much do you get per month?</h4><p>Salary, freelance – whatever you can count on. In US dollars.</p></div><div class="card"><div class="frow"><div class="l"><span>Income USD</span></div><div class="f">1500</div></div></div></div><div class="obbtn">Next</div></div></div></div></div><h3>2. Дохід</h3><p>Перше реальне поле: місячний дохід у доларах.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">3 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:27.3%"></i></div><div class="obb"><div class="obh"><h4>How much do you want to save?</h4><p>We take it off first, so you can't spend it by accident. Then pick the day your month starts – usually payday.</p></div><div class="card"><div class="frow"><div class="l"><span>To save USD</span></div><div class="f">200</div></div><div class="frow"><div class="l"><span>Month starts on day</span><small>1–28</small></div><div class="f">1</div></div></div></div><div class="obbtn">Next</div></div></div></div></div><h3>3. Заощадження</h3><p>Скільки відкласти і з якого дня починається місяць.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">4 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:36.4%"></i></div><div class="obb"><div class="obh"><h4>What must you pay?</h4><p>Rent, loans, subscriptions – everything that is due each month. One line per payment.</p></div><div class="card"><div style="font-size:13px;color:var(--dim);line-height:1.5!important;padding-bottom:2px">1&nbsp;&nbsp;Amount in UAH<br>2&nbsp;&nbsp;Rate you really pay at – leave empty and we use the NBU rate<br>3&nbsp;&nbsp;Tap the sign to pick the currency: $ € lei</div><div class="nbu">NBU now: USD 41.50 · EUR 48.20 · RON 9.30</div><div class="pr"><div class="pn">Rent</div><div class="nb u">12000</div><div class="nb r">46.30</div><svg width="16" height="18" viewBox="0 0 18 20" fill="none" stroke="#2FE0BD" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.2c-.8-1.3-2.4-2-4.4-2-2.6 0-4.3 1.3-4.3 3.1 0 4.3 8.6 2.4 8.6 6.9 0 1.9-1.8 3.4-4.5 3.4-2.2 0-3.9-.9-4.6-2.4" stroke-width="1.8"/><path d="M7.4 1v18M10.6 1v18" stroke-width="1.5"/></svg><span style="width:10px;font-size:10px;color:var(--dim)">✕</span></div><div class="pres">= $259</div><div class="pr"><div class="pn">Loan</div><div class="nb u">6000</div><div class="nb r"></div><svg width="16" height="18" viewBox="0 0 18 20" fill="none" stroke="#2FE0BD" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.2c-.8-1.3-2.4-2-4.4-2-2.6 0-4.3 1.3-4.3 3.1 0 4.3 8.6 2.4 8.6 6.9 0 1.9-1.8 3.4-4.5 3.4-2.2 0-3.9-.9-4.6-2.4" stroke-width="1.8"/><path d="M7.4 1v18M10.6 1v18" stroke-width="1.5"/></svg><span style="width:10px;font-size:10px;color:var(--dim)">✕</span></div><div class="pres">= $145</div><div class="pr"><div class="pn">Course</div><div class="nb u">4800</div><div class="nb r">48.20</div><svg width="16" height="18" viewBox="0 0 18 20" fill="none" stroke="#2FE0BD" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.6A6 6 0 0 0 11 3.4C7.7 3.4 5.4 6.2 5.4 10s2.3 6.6 5.6 6.6c1.4 0 2.6-.4 3.5-1.2" stroke-width="1.8"/><path d="M2.5 8.3h8.5M2.5 11.7h8.5" stroke-width="1.5"/></svg><span style="width:10px;font-size:10px;color:var(--dim)">✕</span></div><div class="pres">= €100 ≈ $116</div><div class="addl">＋ add line</div><div class="tot"><span>Total UAH</span><b>22800</b></div><div class="tot"><span>Total in USD</span><b class="accent">$520</b></div></div><div class="obn">You can change all of this later in ⚙️ Settings.</div></div><div class="obbtn">Next</div></div></div></div></div><h3>4. Що треба сплатити</h3><p>Гривні, власний курс і валюта кожного платежу. Порожній курс – це курс НБУ.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">5 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:45.5%"></i></div><div class="obb"><div class="obh"><h4>Here's your daily limit</h4><p>This is what you can spend each day and still reach the end of the month with your savings untouched.</p></div><div class="card"><div class="t11a">🏠  Home</div><div class="big">116 RON / day</div><div style="font-size:14px;color:var(--muted)">≈ $26 per day</div></div><div class="card"><div style="font-size:15px;font-weight:700">Spent anything today?</div><div style="font-size:12px;color:var(--dim);padding:2px 0 4px">It lands in 📒 Journal, on today's card.</div><div class="frow"><div class="l"><span>Amount</span><small>125  or  125, 40, 30</small></div><div class="f">48</div></div><div class="cur"><div>UAH</div><div class="on">RON</div><div>USD</div><div>EUR</div></div><div style="margin-top:10px;border:1px solid var(--fieldb);border-radius:14px;background:var(--field);text-align:center;padding:12px;color:var(--acc);font-weight:700;font-size:15px">Add</div></div></div><div class="obbtn">Next</div></div></div></div></div><h3>5. Денний ліміт</h3><p>Ліміт на день вже порахований; тут же можна вписати сьогоднішню витрату.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">6 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:54.5%"></i></div><div class="obb"><div class="obh"><h4>Make categories yours</h4><p>Home has a tile for each kind of spending: tap a tile, type the amount, done.</p></div><div class="card"><div class="sx"><img src="emoji_food.png" style="width:40px;height:40px" alt=""><img src="emoji_beer.png" style="width:40px;height:40px" alt=""><img src="emoji_spirits.png" style="width:40px;height:40px" alt=""><img src="emoji_eatout.png" style="width:40px;height:40px" alt=""></div><div class="sx" style="padding-top:14px"><img src="emoji_fuel.png" style="width:40px;height:40px" alt=""><img src="emoji_subs.png" style="width:40px;height:40px" alt=""><img src="emoji_gifts.png" style="width:40px;height:40px" alt=""><img src="emoji_electronics.png" style="width:40px;height:40px" alt=""></div></div><div class="card"><div class="tip"><b>Reorder</b><span>Hold a tile and drag it to a new place.</span></div><div class="tip"><b>Hide</b><span>Drag a tile off the grid.</span></div><div class="tip"><b>Add or restore</b><span>Tap ＋ to create your own category or bring a hidden one back.</span></div></div></div><div class="obbtn">Next</div></div></div></div></div><h3>6. Категорії</h3><p>Переставити, сховати, додати свою.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">7 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:63.6%"></i></div><div class="obb"><div class="obh"><h4>Swipe up: stats</h4><p>On Home, pull the bottom sheet up to see how today and the whole month are going.</p></div><div class="card"><div class="ringrow"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="33" fill="none" stroke="#1C2A28" stroke-width="8"/><circle cx="37" cy="37" r="33" fill="none" stroke="#2FE0BD" stroke-width="8" stroke-linecap="round" stroke-dasharray="85 122" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" fill="#2FE0BD" font-size="14" font-weight="700" font-family="DM Sans">41%</text></svg><div><small>Spent today</small><b>48 / 116 RON</b></div></div><div class="vrow"><span>Remain total</span><b>2 330 RON</b></div><div class="vrow"><span>Buffer<small style="display:block;font-size:11px;color:var(--dim)">119 RON / day till the end</small></span><b class="accent">+85 RON</b></div></div><div class="card"><div class="tip"><b>Remain total</b><span>What is left of this month's money, savings excluded.</span></div><div class="tip"><b>Buffer</b><span>Plus – you're ahead of the plan. Minus – you've spent more than the plan so far.</span></div></div></div><div class="obbtn">Next</div></div></div></div></div><h3>7. Шторка статистики</h3><p>Свайп угору на Home: сьогодні, залишок, буфер.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">8 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:72.7%"></i></div><div class="obb"><div class="obh"><h4>Where the money goes</h4><p>Under the numbers you'll find today's spending by category, so you see what ate the limit.</p></div><div class="card"><div class="cb"><span>Food</span><b>26 RON</b></div><div class="bar"><i style="width:55%"></i></div><div class="cb"><span>Eating out</span><b>17 RON</b></div><div class="bar"><i style="width:35%"></i></div><div class="cb"><span>Fuel</span><b>5 RON</b></div><div class="bar"><i style="width:10%"></i></div></div></div><div class="obbtn">Next</div></div></div></div></div><h3>8. Куди йдуть гроші</h3><p>Витрати за категоріями під числами.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">9 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:81.8%"></i></div><div class="obb"><div class="obh"><h4>Overspent? The limit adjusts</h4><p>No panic. If you went over, tomorrow's daily limit gets smaller, so the month still ends where you planned.</p></div><div class="card"><div class="vrow"><span>Buffer</span><b>−160 RON</b></div><div class="vrow"><span>Daily limit before</span><b>116 RON</b></div><div class="vrow"><span>Daily limit now</span><b class="accent">108 RON</b></div></div><div class="obn">The limit stays fixed during the day and is recounted the next morning.</div></div><div class="obbtn">Next</div></div></div></div></div><h3>9. Перевитрата</h3><p>Ліміт сам підлаштовується – наступного дня.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">10 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:90.9%"></i></div><div class="obb"><div class="obh"><h4>Journal: every day of the cycle</h4><p>📒 Every day is a card with the total. Tap a card to open the expenses.</p></div><div class="card"><div class="vrow"><span>Today</span><b>48 RON</b></div><div class="vrow"><span>Yesterday</span><b>97 RON</b></div><div class="vrow"><span>2 days ago</span><b>131 RON</b></div></div><div class="card"><div class="tip"><b>✏️ Edit</b><span>Change the amount, currency or category of any expense.</span></div><div class="tip"><b>Colours</b><span>Green – under the plan, red – over it.</span></div></div></div><div class="obbtn">Next</div></div></div></div></div><h3>10. Журнал</h3><p>Кожен день циклу – картка із сумою.</p></div><div class="ph reveal"><div class="device"><div class="vp"><div class="scr"><div class="sbar"><span>9:41</span><span class="bat"></span></div><div class="ob"><div class="obt"><span class="m">‹ Back</span><span class="n">11 / 11</span><span class="r">Skip</span></div><div class="obp"><i style="width:100.0%"></i></div><div class="obb"><div class="obh"><h4>One more thing: converter</h4><p>💱 Quick currency conversion with bank rates – RON, UAH, USD, EUR. Tap a number to copy it.</p></div><div class="card"><div class="tip"><b>RO</b><span>BNR reference rates.</span></div><div class="tip"><b>UA</b><span>NBU, Monobank and A-Bank.</span></div><div class="tip"><b>MAN</b><span>Type your own rate.</span></div></div><div class="obn">That's it. Have a good month!</div></div><div class="obbtn">Done</div></div></div></div></div><h3>11. Конвертер</h3><p>Останній екран: курси НБУ, BNR, Monobank, A-Bank.</p></div></div>
   <div class="devnote reveal">
-    <h4>Кроки 2–4 – одразу з реальними полями</h4>
-    <p>Дохід, заощадження й обов'язкові платежі вводяться прямо в картках Settings: сума в гривнях, курс, за яким реально платиш (порожнє поле – курс НБУ), і знак валюти $, € або lei. Далі видно справжній денний ліміт.</p>
+    <h4>Екран «What must you pay?» – з реальними полями</h4>
+    <p>Для кожного платежу вводиш суму в гривнях, курс, за яким реально платиш (порожнє поле – курс НБУ), і тапом на знаку обираєш валюту: $, € або lei. Під рядком одразу видно результат, унизу – сума в доларах.</p>
     <h4 style="margin-top:22px">Для розробника</h4>
-    <p>Settings → DEVELOPER: перемикач «Onboarding on launch» (тільки перший запуск / кожен запуск / ніколи) і кнопка «Onboarding», щоб пройти його ще раз. Повторний прохід нічого не змінює в даних.</p>
+    <p>У Settings є блок DEVELOPER: перемикач «Onboarding on launch» (тільки перший запуск / кожен запуск / ніколи) і кнопка «Onboarding», щоб пройти його ще раз у будь-який момент. Повторний прохід іде на демо-числах і нічого не змінює в даних.</p>
+    <div class="tg"><span class="sw"></span>Onboarding on launch</div>
   </div>
 </div></section>
 
@@ -994,7 +479,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div><b>V2 – V4</b><span>Журнал, конвертер, свої категорії, синхронізація з таблицею</span></div>
     <div><b>V5</b><span>Повністю автономний, без Google Sheets</span></div>
     <div><b>V5.1 – V5.3</b><span>Журнал: рядок на категорію, згортання днів, перерахунок ліміту при перевитраті</span></div>
-    <div class="now"><b>V5.4 – V5.5</b><span>Онбординг поверх справжніх екранів</span></div>
+    <div class="now"><b>V5.4</b><span>Онбординг при першому запуску</span></div>
     <div class="next"><b>Далі</b><span>Архів місяців і експорт у Excel / CSV</span></div>
   </div>
 </div></section>
@@ -1005,7 +490,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="reveal d1">
     <h1><span class="name">Bablo App</span><span class="claim">твоє бабло під контролем.</span></h1>
     <a class="req" href="https://drive.google.com/drive/folders/1EvtL4_k1hdvClEvVKmwQ2M-kC71pLHgy?usp=sharing" target="_blank" rel="noopener">Click to Request Access <svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
-    <div><div class="platform"><i></i>Android · V5.5</div></div>
+    <div><div class="platform"><i></i>Android · V5.9</div></div>
   </div>
 </div></section>
 
@@ -1020,20 +505,6 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const nav=document.getElementById('nav'),hero=document.getElementById('top');
 const onScroll=()=>nav.classList.toggle('show',scrollY>hero.offsetHeight-80);
 addEventListener('scroll',onScroll,{passive:true});onScroll();
-</script>
-<script>
-(function(){
- function off(el,root){var x=0,y=0;while(el&&el!==root){x+=el.offsetLeft;y+=el.offsetTop;el=el.offsetParent}return [x,y]}
- function lay(){document.querySelectorAll('.obs').forEach(function(s){
-  s.querySelectorAll('.obo').forEach(function(o){o.remove()});
-  var keys=(s.dataset.t||'').split(',').filter(Boolean),sharp=s.querySelector('.sharp'),d='';
-  keys.forEach(function(k){var el=sharp.querySelector('[data-ob="'+k+'"]');if(!el)return;var p=off(el,s),w=el.offsetWidth,h=el.offsetHeight;
-   d+='M'+p[0]+' '+p[1]+'h'+w+'v'+h+'h'+(-w)+'Z';
-   var o=document.createElement('div');o.className='obo';o.style.cssText='left:'+(p[0]-3)+'px;top:'+(p[1]-3)+'px;width:'+(w+6)+'px;height:'+(h+6)+'px';s.appendChild(o)});
-  sharp.style.clipPath=d?'path("'+d+'")':'inset(100%)';
- })}
- if(document.fonts&&document.fonts.ready)document.fonts.ready.then(lay);addEventListener('load',lay);lay();
-})();
 </script>
 </body>
 </html>
